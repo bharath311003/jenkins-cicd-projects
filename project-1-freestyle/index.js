@@ -7,7 +7,7 @@ app.get("/", (req, res) => {
   res.status(200).json({
     status: "ok",
     project: "project-1-freestyles API",
-    message: "i tha .....",
+    message: "i tha unaal",
   });
 });
 
